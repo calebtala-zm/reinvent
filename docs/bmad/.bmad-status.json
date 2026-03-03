@@ -1,0 +1,7 @@
+{
+  "project": "reinvent",
+  "initialized": true,
+  "phase": "setup",
+  "completedSteps": ["scaffold", "ci-setup"],
+  "createdAt": "2026-03-03T08:33:00.000Z"
+}
